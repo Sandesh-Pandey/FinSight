@@ -1,0 +1,105 @@
+{
+  "server": {
+    "name": "Demo Server",
+    "instructions": null,
+    "version": "4.2.5",
+    "website_url": null,
+    "icons": null,
+    "generation": 2,
+    "capabilities": {
+      "tools": {
+        "listChanged": true
+      },
+      "resources": {
+        "subscribe": false,
+        "listChanged": false
+      },
+      "prompts": {
+        "listChanged": false
+      },
+      "logging": {}
+    }
+  },
+  "environment": {
+    "fastmcp": "4.2.5",
+    "mcp": "2.3.0"
+  },
+  "tools": [
+    {
+      "key": "tool:roll_dice@",
+      "name": "roll_dice",
+      "description": "Roll a number of dice and return the results.",
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "n_dices": {
+            "default": 1,
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "output_schema": {
+        "properties": {
+          "result": {
+            "items": {
+              "type": "integer"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "x-fastmcp-wrap-result": true
+      },
+      "annotations": null,
+      "tags": null,
+      "title": null,
+      "icons": null,
+      "meta": null
+    },
+    {
+      "key": "tool:add_numbers@",
+      "name": "add_numbers",
+      "description": "Add two numbers together.",
+      "input_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "a": {
+            "type": "number"
+          },
+          "b": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "a",
+          "b"
+        ],
+        "type": "object"
+      },
+      "output_schema": {
+        "properties": {
+          "result": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "x-fastmcp-wrap-result": true
+      },
+      "annotations": null,
+      "tags": null,
+      "title": null,
+      "icons": null,
+      "meta": null
+    }
+  ],
+  "prompts": [],
+  "resources": [],
+  "templates": []
+}
